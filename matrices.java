@@ -105,7 +105,7 @@ import java.util.*;
 
 
 
-public class matrices {
+ /*public class matrices {
     public static void printSpiralAndFindLargest(int matrix[][]) {
         int startRow = 0;
         int startCol = 0;
@@ -172,7 +172,7 @@ public class matrices {
         
         printSpiralAndFindLargest(matrix);
     }
-}
+}*/
 
 /*public class matrices {  
   /*public static int digonalSum(int matrix[] []){
@@ -214,7 +214,7 @@ public class matrices {
 
 // search in sorted matrix 
 
-/*public class matrices{
+public class matrices{
   public static boolean staircaseSearch(int matrix[][] , int key){
     int row = 0,col = matrix[0].length-1;
     while(row<matrix.length && col>=0){
@@ -235,11 +235,11 @@ public class matrices {
 
 
     public static void main (String args[]){
-        int matrix[][] = {{10, 20, 30, 40},{15, 25, 35, 45 },{27, 29, 37, 48 },{32, 33, 39, 50 }};
-        int key = 48;
-        staircaseSearch(matrix,33);
+        int matrix[][] = {{10, 20, 30, 40},{15, 25, 35, 45 },{27, 29, 37, 48 },{47, 55, 56, 76 }};
+        int key = 55;
+        staircaseSearch(matrix,55);
     } 
-} */
+} 
 
 
 

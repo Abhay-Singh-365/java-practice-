@@ -81,7 +81,7 @@ public class subarrays {
     }
 
     public static void main(String[] args) {
-        int numbers[] = {1,-2,6,-1,3};
+        int numbers[] = {2,4,-5,6,3};
         maxsubarraysum(numbers);
     }
 }

@@ -16,8 +16,8 @@ public class binary {
         return -1;
     }
     public static void main(String[] args) {
-        int numbers[] = {2,4,6,8,10,12,14};
-        int key= 12;
+        int numbers[] = {14,10,8,6,4,2};
+        int key= 18;
         System.out.println("index of key:"+binarySearch(numbers,key));
         
     }

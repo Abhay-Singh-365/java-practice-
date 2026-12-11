@@ -1,5 +1,5 @@
 // linear search
-  /*public class array {
+   public class array {
     public static int linearsearch ( int number[], int key){
         for( int i=0; i<number.length; i++){
             if (number[i]==key) {
@@ -10,7 +10,7 @@
     }
     public static void main(String[] args) {
         int numbers[] = {2,4,6,8,10,12,14,16};
-        int key= 20;
+        int key= 16;
       int index = linearsearch(numbers, key);
       if (index==-1) {
         System.out.println (" not found ");
@@ -21,12 +21,12 @@
 
         
     }
-} */
+} 
 
 
                     // reverse an array 
 
- public class array {
+/* public class array {
 
   public static void reverse ( int numbers[]){
     int first = 0, last = numbers.length -1 ;
@@ -51,7 +51,7 @@
     }
      System.out.println();
   }
-}
+}*/
 
 
            // pairs in a array

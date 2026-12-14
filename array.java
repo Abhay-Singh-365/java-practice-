@@ -1,5 +1,5 @@
 // linear search
-   public class array {
+  /*  public class array {
     public static int linearsearch ( int number[], int key){
         for( int i=0; i<number.length; i++){
             if (number[i]==key) {
@@ -21,8 +21,30 @@
 
         
     }
-} 
+} */
 
+public class array {
+  public static int linearsearch(String menu [], String key ){
+    for(int i= 0; i<menu .length; i++){
+      if(menu[i]==key){
+        return i;
+      }
+    }
+    return -1;
+  }
+  public static void main(String[] args){
+    String menu[] = {"mango","frout","smosa","tea"};
+    String key = "tea";
+    int  rat  = linearsearch(menu, key);
+   if(rat == -1){
+    System.out.println("NOT FOUND" );
+   }
+   else{
+    System.out.println("key found at" + rat);
+   }
+    
+  }
+}
 
                     // reverse an array 
 

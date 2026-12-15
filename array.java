@@ -22,8 +22,8 @@
         
     }
 } */
-
-public class array {
+                       // menu useing string
+/*public class array {
   public static int linearsearch(String menu [], String key ){
     for(int i= 0; i<menu .length; i++){
       if(menu[i]==key){
@@ -44,7 +44,7 @@ public class array {
    }
     
   }
-}
+}*/
 
                     // reverse an array 
 
@@ -79,12 +79,11 @@ public class array {
            // pairs in a array
 
 
-  /*public class array{
+  public class array{
 
   public static void printpairs( int numbers[] ){
   int  tp = 0;
     for( int i = 0; i<numbers.length; i++){
-     
       int curent = numbers[i];
       for( int  j=i+1; j<numbers.length; j++){
         System.out.print("("+curent+","+numbers[j]+")");
@@ -99,7 +98,7 @@ public class array {
 
 
   public static void main ( String  args[] ){
-       int numbers[] = {2,4,6,8,10};
+       int numbers[] = {6,7,8,9,10};
        printpairs(numbers);
   }
-}*/
+}

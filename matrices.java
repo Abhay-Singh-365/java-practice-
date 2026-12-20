@@ -236,8 +236,8 @@ public class matrices{
 
     public static void main (String args[]){
         int matrix[][] = {{10, 20, 30, 40},{15, 25, 35, 45 },{27, 29, 37, 48 },{47, 55, 56, 76 }};
-        int key = 48;
-        staircaseSearch(matrix,48);
+        int key = 40;
+        staircaseSearch(matrix,15);
     } 
 } 
 

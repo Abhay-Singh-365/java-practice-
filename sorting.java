@@ -155,7 +155,7 @@ public static void main (String args []){
    }
 
   public static void main(String args[]){
-    Integer arr[] = {5,4,1,3,2};
+    Integer arr[] = {5,4,9,7,1,6};
      Arrays.sort(arr,Collections.reverseOrder());
      printArr(arr);
   } 

@@ -18,8 +18,8 @@ public class strings {
        // String fullName = "Abhay singh";
        //System.out.println(fullName.length());
 
-      String firstName = "Raja singh";
-      String lastName = "Rajput";
+      String firstName = "youtube";
+      String lastName = ".com";
       String fullName = firstName + " " + lastName;
       System.out.println(fullName );
       
